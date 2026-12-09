@@ -1,8 +1,106 @@
+<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="InteresSimple.Maui.Views.MainPage"
-             Title="MainPage">
-    <VerticalStackLayout>
-    
-    </VerticalStackLayout>
+             Title="Interés Simple"
+             BackgroundColor="#EEF1F6">
+
+    <Grid
+        RowDefinitions="*, *, *"
+        ColumnDefinitions="*"
+        Padding="12"
+        >
+        <Border
+            Grid.Column="0"
+            Grid.Row="0"
+            BackgroundColor="White">
+            <Grid
+                RowDefinitions="*, * ,*"
+                ColumnDefinitions="Auto, *"
+                Padding="6">
+                <Label
+                    Grid.Column="0"
+                    Grid.Row="0"
+                    Text="Monto Inicial"
+                    TextColor="Black"/>
+                <Entry
+                    Grid.Column="1"
+                    Grid.Row="0"
+                    Background="Gray"/>
+                <Label
+                    Grid.Column="0"
+                    Grid.Row="1"
+                    TextColor="Black"
+                    Text="tasa de interes (%):"/>
+                <Entry
+                    Grid.Column="1"
+                    Grid.Row="1"
+                    BackgroundColor=/>
+                <Label
+                    Grid.Column="0"
+                    Grid.Row="2"
+                    TextColor="Black"
+                    Text="Duracion en años:"/>
+                <Entry
+                    Grid.Column="1"
+                    Grid.Row="2"
+                    BackgroundColor="Gray"/>
+
+
+
+            </Grid>
+
+        </Border>
+        <HorizontalStackLayout
+            Grid.Column="0"
+            Grid.Row="1"
+            Spacing="25"
+            Padding="30,0"
+            HorizontalOptions="Center"
+            VerticalOptions="Center">
+            <Button
+                Text="Calcular"
+                BackgroundColor="BlueViolet"
+                TextColor="White"/>
+            <Button
+                Text="Limpiar"
+                BackgroundColor="BlueViolet"
+                TextColor="White"/>
+
+
+        </HorizontalStackLayout>
+
+        <Border
+            
+            Grid.Column="0"
+            Grid.Row="2"
+            BackgroundColor="WhiteSmoke">
+            <VerticalStackLayout
+                Padding="8,16">
+                <Label
+                    Text="Importe del interes anual: "
+                    TextColor="Black"/>
+                <Label
+                    Text="$6.000.00"
+                    TextColor="Black"
+                    HorizontalOptions="Center"
+                    Padding="6"/>
+                <Label
+                    Text="Importe del pretamo al final del periodo"
+                    TextColor="Black"/>
+                <Label
+                    Text="$16.000.00"
+                    TextColor="Black"
+                    HorizontalOptions="Center"
+                    Padding="6"/>
+            </VerticalStackLayout>
+
+
+
+        </Border>
+
+
+
+    </Grid>
+
 </ContentPage>
