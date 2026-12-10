@@ -33,6 +33,7 @@
                 <Entry
                     Grid.Column="1"
                     Grid.Row="0"
+                    Text="{Binding MontoInicial}"
                     BackgroundColor="#334155"
                     TextColor="#F8FAFC"
                     Keyboard="Numeric"
@@ -47,6 +48,7 @@
                 <Entry
                     Grid.Column="1"
                     Grid.Row="1"
+                    Text="{Binding PorcentajeInteres}"
                     BackgroundColor="#334155"
                     TextColor="#F8FAFC"
                     Keyboard="Numeric"
@@ -61,6 +63,7 @@
                 <Entry
                     Grid.Column="1"
                     Grid.Row="2"
+                    Text="{Binding AniosPlazo}"
                     BackgroundColor="#334155"
                     TextColor="#F8FAFC"
                     Keyboard="Numeric"
@@ -77,11 +80,13 @@
             VerticalOptions="Center">
             <Button
                 Text="Calcular"
+                Command="{Binding CalcularCommand}"
                 BackgroundColor="#0D9488"
                 TextColor="#F8FAFC"
                 Padding="20,10"/>
             <Button
                 Text="Limpiar"
+                Command="{Binding LimpiarCommand}"
                 BackgroundColor="#475569"
                 TextColor="#F8FAFC"
                 Padding="20,10"/>
@@ -101,7 +106,7 @@
                     Text="Importe del interés anual:"
                     TextColor="#CBD5E1"/>
                 <Label
-                    Text="$6,000.00"
+                    Text="{Binding MontoInteres}"
                     TextColor="#2DD4BF"
                     FontAttributes="Bold"
                     FontSize="Medium"
@@ -112,7 +117,7 @@
                     Text="Importe del préstamo al final del período:"
                     TextColor="#CBD5E1"/>
                 <Label
-                    Text="$16,000.00"
+                    Text="{Binding SaldoFinal}"
                     TextColor="#34D399"
                     FontAttributes="Bold"
                     FontSize="Medium"
